@@ -1,5 +1,3 @@
-#Setting Up Sensorbook
-
 ##Step 1: Create a SQL Database: 
 Sensorbook requires a SQL database to store all current sensor data and also additional metadata of each sensor. 
 Create a SQL Database in your local and note the access information.
@@ -50,7 +48,6 @@ Best is to open the previously cloned site with Visual studio Online.
 * Now Add the Table storage Connection string this is constructed from the account name and the primary key. (Go to “Manage Access Keys” in the Table Store Dashboard)
 replace the “mysensorbook” and the key content but keep the format as shown in the example below. 
 ![](http://serialhub.azurewebsites.net/gitpictures/sconfig5.png)
-
 ![](http://serialhub.azurewebsites.net/gitpictures/sconfig6.png)
 
 * To secure your instance of sensorbook you need to define an “Accesstoken”. This is used by every sensor and to create a sensor. Also you need to define a “Adminkey” this is used by the configuration tools to access all sensors and Manage the Metadata. 
