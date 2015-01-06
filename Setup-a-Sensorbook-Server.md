@@ -21,7 +21,6 @@ To modify the files enable “Edit in Visual Studio Online”
 
 Also change the start file of the website to “hostingstart.php” and move this to the top of the list. 
 ![](http://serialhub.azurewebsites.net/gitpictures/website6.png)
-
 ![](http://serialhub.azurewebsites.net/gitpictures/website7.png)
 
 ##Step 3: create a storage to save Sensor data history. 
