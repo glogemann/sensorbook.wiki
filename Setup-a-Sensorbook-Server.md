@@ -16,3 +16,14 @@ Now configure the Website and “Setup deployment from source control”. Chose 
 Then clone the site. 
 ![](http://serialhub.azurewebsites.net/gitpictures/website3.png)
 
+The website now contains all required PHP and files. Best is to disconnect from the GIT repository as you have to modify some files with your credentials. Those should not make the way to the GIT repository. 
+To modify the files enable “Edit in Visual Studio Online” 
+![](http://serialhub.azurewebsites.net/gitpictures/website4.png)
+
+Also change the start file of the website to “hostingstart.php” and move this to the top of the list. 
+![](http://serialhub.azurewebsites.net/gitpictures/website5.png)
+
+![](http://serialhub.azurewebsites.net/gitpictures/website6.png)
+
+
+
